@@ -1,1 +1,1 @@
-- [Resource not accessible by integration](../Resource-not-accessible-by-integration)
+- [Resource not accessible by integration](Resource-not-accessible-by-integration)
