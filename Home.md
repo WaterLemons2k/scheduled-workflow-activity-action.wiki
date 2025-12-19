@@ -1,1 +1,1 @@
-Welcome to the scheduled-workflow-activity-action wiki!
+- [Resource not accessible by integration](../Resource-not-accessible-by-integration)
